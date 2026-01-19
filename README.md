@@ -1,0 +1,1 @@
+# clamav-virus-event-script
